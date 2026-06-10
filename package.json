@@ -1,0 +1,20 @@
+{
+  "name": "outreach-pipeline",
+  "version": "1.0.0",
+  "description": "Automated cold-outreach pipeline: one domain in, personalized emails out",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dry-run": "node index.js notion.so --dry-run",
+    "test": "node index.js notion.so --dry-run --limit=2"
+  },
+  "keywords": ["outreach", "automation", "pipeline", "cold-email"],
+  "author": "Saraswati S",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.3.1",
+    "nodemailer": "^6.9.0"
+  }
+}
